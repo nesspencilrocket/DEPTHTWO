@@ -1,0 +1,12 @@
+# UE generated files
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+.vs/
+BuildChecks/
+*.sln
+*.suo
+*.obj
+*.pdb
+*.blend1
